@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Godavari Goundgave — Computer Engineering Student | Aspiring Web Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Godavari Goundgave — Second Year B.Tech Computer Engineering student at Zeal College of Engineering and Research, Pune. Aspiring Web Developer, CampusConnect Intern, and SIH 2026 Participant."
+  />
+  <meta property="og:title" content="Godavari Goundgave — Engineering Portfolio" />
+  <meta
+    property="og:description"
+    content="Computer Engineering Student | Aspiring Web Developer. Explore About Me, Education, Technical Skills, CampusConnect Internship, SIH 2026 Achievements, Certifications, and Contact."
+  />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient Background Glows -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <span class="grid-overlay"></span>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="#hero" class="brand" aria-label="Godavari Goundgave Home">
+        <span class="brand-mark" aria-hidden="true">GG</span>
+        <span class="brand-text">
+          <strong>Godavari Goundgave</strong>
+          <small>Computer Engg. · Aspiring Web Dev</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">Let's Connect</a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <!-- Hero / Welcome Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="availability-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Computer Engineering Student · ZCOER, Pune</span>
+          </div>
+
+          <p class="hero-welcome-tag">WELCOME TO MY PORTFOLIO!</p>
+
+          <h1 class="hero-title">
+            <span class="gradient-text">Godavari Goundgave</span>
+            <span class="hero-role-line">Aspiring Web Developer &amp; Tech Learner.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            I am a passionate Computer Engineering student with a strong interest in
+            <strong>Web Development</strong> and <strong>Software Technology</strong>.
+            I enjoy learning new technologies, exploring creative ideas, and developing
+            solutions through programming. I believe in continuous learning, teamwork,
+            and improving my technical skills through practical experience.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore CampusConnect &amp; Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#certifications" class="btn btn-glass">View SIH 2026 Certificate</a>
+          </div>
+
+          <div class="hero-stats" aria-label="Portfolio highlights">
+            <div class="stat-item">
+              <strong>S.Y. B.Tech</strong>
+              <span>Computer Engineering</span>
+            </div>
+            <div class="stat-item">
+              <strong>2-Month</strong>
+              <span>College Internship</span>
+            </div>
+            <div class="stat-item">
+              <strong>SIH 2026</strong>
+              <span>Hackathon Participant</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-card-stack">
+            <article class="hero-showcase-card glass-card">
+              <div class="hero-image-frame">
+                <img
+                  src="assets/images/design-web-ui.jpg"
+                  alt="Web development and CampusConnect interface showcase"
+                  width="800"
+                  height="600"
+                />
+                <span class="floating-badge">Featured · CampusConnect</span>
+              </div>
+              <div class="hero-card-meta">
+                <div>
+                  <span class="mono-label">2-MONTH INTERNSHIP PROJECT</span>
+                  <h2>CampusConnect Lost &amp; Found</h2>
+                </div>
+                <button
+                  type="button"
+                  class="icon-circle-btn"
+                  id="heroPreviewBtn"
+                  aria-label="Inspect CampusConnect project in lightbox"
+                >
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                  </svg>
+                </button>
+              </div>
+            </article>
+
+            <div class="floating-glass-chip chip-top glass-card">
+              <span class="chip-dot cyan"></span>
+              <span>Java · C · C++ · HTML · CSS · MySQL</span>
+            </div>
+
+            <div class="floating-glass-chip chip-bottom glass-card">
+              <span class="chip-dot pink"></span>
+              <span>Zeal College of Engineering &amp; Research, Pune</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. About Me -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="profile-id-card glass-card">
+            <div class="profile-banner">
+              <span class="mono-label">STUDENT PROFILE</span>
+              <span class="status-tag">S.Y. B.TECH</span>
+            </div>
+            <div class="profile-avatar-ring">
+              <img
+                src="assets/images/godavari-profile.jpg"
+                alt="Portrait of Godavari Goundgave"
+                class="profile-photo"
+                width="320"
+                height="320"
+              />
+            </div>
+            <h3 class="profile-name">Godavari Goundgave</h3>
+            <p class="profile-role">Computer Engineering Student | Aspiring Web Developer</p>
+
+            <dl class="profile-meta-list">
+              <div>
+                <dt>Institute</dt>
+                <dd>Zeal College of Engineering and Research, Narhe, Pune</dd>
+              </div>
+              <div>
+                <dt>Degree &amp; Year</dt>
+                <dd>B.Tech Computer Engineering · Second Year (Sem III)</dd>
+              </div>
+              <div>
+                <dt>Core Stack</dt>
+                <dd>Java, C, C++, HTML, CSS, MySQL (Basics)</dd>
+              </div>
+              <div>
+                <dt>Career Goal</dt>
+                <dd>Become a Skilled Software &amp; Web Developer</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-kicker">01 / ABOUT ME</span>
+          <h2 class="section-title">Continuous Learning, Teamwork &amp; Practical Innovation.</h2>
+          <p>
+            Hello! I am <strong>Godavari Goundgave</strong>, currently pursuing my Second Year of B.Tech in
+            Computer Engineering at <strong>Zeal College of Engineering and Research, Pune</strong>. I have
+            successfully completed my first year of engineering with enthusiasm and a strong interest in learning
+            new technologies.
+          </p>
+          <p>
+            I am particularly interested in <strong>Web Development</strong> and enjoy exploring how websites and
+            applications are designed and developed. I have foundational knowledge of <strong>Java, C, and C++</strong>,
+            along with <strong>HTML, CSS, and MySQL</strong> databases.
+          </p>
+          <p>
+            I am a quick learner with strong communication and teamwork skills. I enjoy collaborating with peers,
+            managing project activities, and sharing ideas to achieve common goals. My aim is to continuously build
+            practical experience and grow into a skilled software developer.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-box glass-card">
+              <span class="highlight-num">01</span>
+              <div>
+                <h3>Web &amp; Software Focus</h3>
+                <p>Designing responsive web interfaces with HTML &amp; CSS while strengthening logic in Java, C, C++, and MySQL.</p>
+              </div>
+            </div>
+            <div class="highlight-box glass-card">
+              <span class="highlight-num">02</span>
+              <div>
+                <h3>Collaborative Builder</h3>
+                <p>Hands-on teamwork from a two-month college internship (CampusConnect) and Smart India Hackathon (SIH 2026).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">02 / EDUCATION</span>
+            <h2 class="section-title">Academic Qualifications</h2>
+            <p class="section-desc">
+              My educational background from schooling to pursuing B.Tech in Computer Engineering.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-grid">
+          <article class="timeline-card glass-card reveal featured-edu">
+            <div class="timeline-top">
+              <span class="category-badge">B.Tech (Currently Pursuing)</span>
+              <span class="mono-label">SECOND YEAR · SEM III</span>
+            </div>
+            <h3>Bachelor of Technology (B.Tech) – Computer Engineering</h3>
+            <p class="edu-institute">
+              <strong>Zeal College of Engineering and Research, Pune</strong>
+            </p>
+            <p class="edu-meta">
+              First Year successfully completed with strong enthusiasm for programming and web development.
+              Currently pursuing Second Year (2025 Pattern, Affiliated to SPPU · NAAC A+ Grade).
+            </p>
+            <div class="tag-row">
+              <span>Year: Second Year</span>
+              <span>Status: Pursuing</span>
+              <span>Computer Engineering</span>
+            </div>
+          </article>
+
+          <article class="timeline-card glass-card reveal">
+            <div class="timeline-top">
+              <span class="category-badge">HSC (Class XII)</span>
+              <span class="mono-label">HIGHER SECONDARY</span>
+            </div>
+            <h3>Higher Secondary Certificate (12th – Science)</h3>
+            <p class="edu-institute">
+              <strong>[Add Your Junior College Name, City]</strong>
+            </p>
+            <p class="edu-meta">
+              Board: [Maharashtra State Board / CBSE] · Year of Passing: [2025] · Score: [Add Percentage %].
+              Built strong analytical foundations in Mathematics, Physics, and Chemistry.
+            </p>
+            <div class="tag-row">
+              <span>HSC · Science Stream</span>
+              <span>PCM</span>
+            </div>
+          </article>
+
+          <article class="timeline-card glass-card reveal">
+            <div class="timeline-top">
+              <span class="category-badge">SSC (Class X)</span>
+              <span class="mono-label">SECONDARY SCHOOL</span>
+            </div>
+            <h3>Secondary School Certificate (10th)</h3>
+            <p class="edu-institute">
+              <strong>[Add Your High School Name, City]</strong>
+            </p>
+            <p class="edu-meta">
+              Board: [Maharashtra State Board / CBSE] · Year of Passing: [2023] · Score: [Add Percentage %].
+              Developed early interest in mathematics, logic, and computer technology.
+            </p>
+            <div class="tag-row">
+              <span>SSC · Class X</span>
+              <span>Foundational Academics</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Technical Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">03 / TECHNICAL SKILLS</span>
+            <h2 class="section-title">Skills, Strengths &amp; Areas of Interest</h2>
+            <p class="section-desc">
+              A balanced blend of programming fundamentals, web development, database basics, and collaborative soft skills.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-layout">
+          <article class="platform-card glass-card reveal">
+            <div class="platform-icon gradient-cyan">Programming Languages</div>
+            <h3>Core Programming</h3>
+            <p>Foundational syntax, control flow, modular functions, and object-oriented concepts.</p>
+            <div class="tag-row">
+              <span>Java</span>
+              <span>C Programming</span>
+              <span>C++</span>
+            </div>
+          </article>
+
+          <article class="platform-card glass-card reveal">
+            <div class="platform-icon gradient-violet">Web Development</div>
+            <h3>Front-End Craft</h3>
+            <p>Designing structured, responsive, user-friendly pages and modern web layouts.</p>
+            <div class="tag-row">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Responsive UI</span>
+            </div>
+          </article>
+
+          <article class="platform-card glass-card reveal">
+            <div class="platform-icon gradient-pink">Database</div>
+            <h3>Data Storage Basics</h3>
+            <p>Understanding relational tables, queries, and organizing application records.</p>
+            <div class="tag-row">
+              <span>MySQL (Basic Knowledge)</span>
+              <span>Relational Tables</span>
+            </div>
+          </article>
+
+          <article class="platform-card glass-card reveal">
+            <div class="platform-icon gradient-amber">Soft Skills</div>
+            <h3>Professional Strengths</h3>
+            <p>Effective collaboration, adaptability, and clear communication across team projects.</p>
+            <div class="tag-row">
+              <span>Quick Learner</span>
+              <span>Teamwork &amp; Collaboration</span>
+              <span>Good Communication</span>
+              <span>Project Management</span>
+              <span>Problem-Solving</span>
+              <span>Time Management</span>
+              <span>Adaptability</span>
+            </div>
+          </article>
+
+          <article class="platform-card glass-card reveal wide-skill-card">
+            <div class="platform-icon gradient-cyan">Areas of Interest</div>
+            <h3>Where I'm Growing Next</h3>
+            <p>Exploring how modern software, structured databases, and web technologies solve campus and industry challenges.</p>
+            <div class="tag-row">
+              <span>Web Development</span>
+              <span>Software Development</span>
+              <span>Database Management</span>
+              <span>Learning New Technologies</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Projects & Internship Experience -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">04 / PROJECTS &amp; INTERNSHIP EXPERIENCE</span>
+            <h2 class="section-title">Practical Experience &amp; Projects</h2>
+            <p class="section-desc">
+              Real-world team development experience from my two-month college internship and academic initiatives.
+            </p>
+          </div>
+          <div class="gallery-controls-meta">
+            <span class="result-count" id="galleryCount" aria-live="polite">Showing 3 projects</span>
+          </div>
+        </div>
+
+        <!-- Featured Two-Month Internship & CampusConnect Spotlight -->
+        <article class="spotlight-card glass-card reveal">
+          <div class="spotlight-content">
+            <div class="cert-badges-row">
+              <span class="category-badge">Two-Month College Internship</span>
+              <span class="mono-label">TEAM PROJECT · ZCOER PUNE</span>
+            </div>
+            <h3>CampusConnect — College Lost &amp; Found Platform</h3>
+            <p>
+              After completing my first year of engineering, I participated in a <strong>two-month internship program</strong>
+              conducted by my college. Working alongside my team, we designed and built <strong>CampusConnect</strong>,
+              a college-based Lost and Found platform helping students and faculty members report and recover lost or
+              found items within the campus.
+            </p>
+
+            <div class="spotlight-columns">
+              <div>
+                <h4 class="mini-heading">Main Features</h4>
+                <ul class="service-list">
+                  <li>Provides a common platform for campus lost and found items.</li>
+                  <li>Allows students to report missing belongings quickly.</li>
+                  <li>Enables users to share information about found items.</li>
+                  <li>Helps connect people who have lost or found something.</li>
+                  <li>Makes recovering lost items faster and easier.</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="mini-heading">My Experience &amp; Growth</h4>
+                <p class="spotlight-note">
+                  Working on CampusConnect helped me understand how real-world problems can be addressed through
+                  technology. It strengthened my teamwork, communication, coordination, and project management skills
+                  while applying technical knowledge in a collaborative environment.
+                </p>
+                <div class="tag-row">
+                  <span>Internship Project</span>
+                  <span>Team Collaboration</span>
+                  <span>Web Platform</span>
+                  <span>Problem Solving</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Filter & Search Controls -->
+        <div class="gallery-toolbar glass-card reveal">
+          <div class="filter-pills" id="filterPills" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="internship" aria-pressed="false">Internship</button>
+            <button type="button" class="filter-btn" data-filter="hackathon" aria-pressed="false">SIH / Hackathon</button>
+            <button type="button" class="filter-btn" data-filter="web-dev" aria-pressed="false">Web &amp; Academic</button>
+          </div>
+
+          <label class="search-box" aria-label="Search projects">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input
+              type="search"
+              id="gallerySearch"
+              placeholder="Search CampusConnect, SIH, HTML..."
+              autocomplete="off"
+            />
+          </label>
+        </div>
+
+        <!-- Interactive Project Cards Grid -->
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Populated dynamically by assets/js/main.js from assets/js/portfolio-data.js -->
+        </div>
+
+        <div class="empty-state glass-card" id="emptyState" hidden>
+          <h3>No matching projects found</h3>
+          <p>Try clearing your search or switching back to all categories.</p>
+          <button type="button" class="btn btn-primary btn-sm" id="resetFiltersBtn">Reset Filters</button>
+        </div>
+
+        <noscript>
+          <div class="glass-card" style="padding: 2rem; text-align: center;">
+            Please enable JavaScript to filter projects and open the interactive project viewer.
+          </div>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- 5. Achievements & Participation -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">05 / ACHIEVEMENTS &amp; PARTICIPATION</span>
+            <h2 class="section-title">Hackathons &amp; Key Milestones</h2>
+            <p class="section-desc">
+              Experiences that shaped my confidence, presentation skills, and real-world engineering mindset.
+            </p>
+          </div>
+        </div>
+
+        <div class="achievements-two-col">
+          <article class="achievement-card glass-card reveal">
+            <div class="cert-badges-row">
+              <span class="category-badge">Smart India Hackathon (SIH)</span>
+              <span class="mono-label">10 SEP 2026</span>
+            </div>
+            <h3>Smart India Hackathon (SIH) 2026 Participation</h3>
+            <p>
+              I participated in the <strong>Smart India Hackathon (SIH)</strong> along with my team at Zeal College
+              of Engineering and Research, Pune. Our team selected a real-world problem statement and prepared and
+              delivered a structured presentation explaining the problem and our proposed technical approach.
+            </p>
+            <h4 class="mini-heading">Key Learnings</h4>
+            <ul class="service-list">
+              <li>Working collaboratively in a team under competition timelines.</li>
+              <li>Understanding and breaking down real-world problem statements.</li>
+              <li>Developing practical solution ideas and presenting them clearly.</li>
+              <li>Improving communication skills and presentation confidence.</li>
+            </ul>
+          </article>
+
+          <article class="achievement-card glass-card reveal">
+            <div class="cert-badges-row">
+              <span class="category-badge">College Internship</span>
+              <span class="mono-label">POST FIRST YEAR</span>
+            </div>
+            <h3>Two-Month College Internship Achievement</h3>
+            <p>
+              Successfully participated in a <strong>two-month college internship program</strong> after completing
+              my first year of B.Tech Computer Engineering and collaborated with my team to develop the
+              <strong>CampusConnect</strong> Lost and Found web platform.
+            </p>
+            <h4 class="mini-heading">Highlights</h4>
+            <ul class="service-list">
+              <li>Applied classroom fundamentals to a campus-focused software product.</li>
+              <li>Practiced task coordination, documentation, and team communication.</li>
+              <li>Built a complete student-centric Lost &amp; Found workflow.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Certifications -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">06 / CERTIFICATIONS</span>
+            <h2 class="section-title">Certificates &amp; Continuous Learning</h2>
+            <p class="section-desc">
+              Verified participation credentials alongside space for upcoming programming courses and technical workshops.
+            </p>
+          </div>
+        </div>
+
+        <div class="cert-showcase glass-card reveal">
+          <div class="cert-details">
+            <div class="cert-badges-row">
+              <span class="category-badge">Verified Certificate</span>
+              <span class="mono-label">SIH 2026 · ZCOER PUNE</span>
+            </div>
+            <h3>Certificate of Participation — Smart India Hackathon 2026</h3>
+            <p>
+              Awarded to <strong>Godavari Goundgave</strong> for participating in the Internal Hackathon for
+              <strong>SIH 2026</strong> organized at Zeal College of Engineering &amp; Research, Narhe, Pune
+              (under Ministry of Education, AICTE &amp; MoE's Innovation Cell).
+            </p>
+
+            <div class="lightbox-specs">
+              <div class="spec-row">
+                <span>Participant</span>
+                <strong>Godavari Goundgave</strong>
+              </div>
+              <div class="spec-row">
+                <span>Event</span>
+                <strong>Internal Hackathon for SIH 2026</strong>
+              </div>
+              <div class="spec-row">
+                <span>Date &amp; Time</span>
+                <strong>Thursday, 10/09/2026 · 9:00 AM</strong>
+              </div>
+              <div class="spec-row">
+                <span>Signatories</span>
+                <strong>SPOC Coordinator · Principal (ZCOER) · Director (ZES)</strong>
+              </div>
+            </div>
+
+            <div class="cert-actions">
+              <a
+                href="assets/docs/SIH-2026-Certificate-Godavari-Goundgave.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+              >
+                Open Certificate PDF ↗
+              </a>
+              <a
+                href="assets/docs/SIH-2026-Certificate-Godavari-Goundgave.pdf"
+                download="SIH-2026-Certificate-Godavari-Goundgave.pdf"
+                class="btn btn-glass btn-sm"
+              >
+                Download PDF
+              </a>
+            </div>
+          </div>
+
+          <div class="cert-preview-box">
+            <iframe
+              src="assets/docs/SIH-2026-Certificate-Godavari-Goundgave.pdf#view=FitH"
+              title="SIH 2026 Certificate of Participation for Godavari Goundgave"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="service-card glass-card reveal">
+            <span class="mono-label">ACADEMIC COURSEWORK</span>
+            <h3>CIE-II Portfolio Website (Activity-6)</h3>
+            <p>
+              Completed for Open Elective: <em>Digital Literacy and Applications</em> (S.Y. B.Tech Sem-III, 2025 Pattern)
+              using pure frontend HTML5, CSS3, and Vanilla JavaScript.
+            </p>
+          </article>
+
+          <article class="service-card glass-card reveal">
+            <span class="mono-label">PROGRAMMING &amp; WORKSHOPS</span>
+            <h3>Upcoming Technical Certifications</h3>
+            <p>
+              This space is ready to be updated with Java, C/C++, Web Development, MySQL, and online course
+              certificates (NPTEL / Coursera / workshops) as I complete them.
+            </p>
+          </article>
+
+          <article class="service-card glass-card reveal">
+            <span class="mono-label">PRACTICAL TRAINING</span>
+            <h3>Two-Month College Internship</h3>
+            <p>
+              Completed college-guided internship training collaborating on the CampusConnect Lost &amp; Found web
+              application after First Year engineering.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact Me -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-kicker">07 / CONTACT ME</span>
+          <h2 class="section-title">Let's Connect!</h2>
+          <p>
+            I am always interested in connecting with people, sharing ideas, learning new technologies, and exploring
+            opportunities in the field of technology. I would be happy to connect, collaborate, and learn together!
+          </p>
+        </div>
+
+        <div class="contact-cards-panel glass-card reveal">
+          <div class="contact-detail-item">
+            <span class="mono-label">NAME</span>
+            <strong>Godavari Goundgave</strong>
+            <small class="email-subnote">S.Y. B.Tech Computer Engineering · Aspiring Web Developer</small>
+          </div>
+
+          <div class="email-copy-box glass-card">
+            <div>
+              <span class="mono-label">EMAIL</span>
+              <strong id="contactEmailText">godavari.goundgave@example.com</strong>
+            </div>
+            <button type="button" class="btn btn-glass btn-sm" id="copyEmailBtn">Copy Email</button>
+          </div>
+
+          <div class="contact-location glass-card">
+            <span class="mono-label">COLLEGE &amp; LOCATION</span>
+            <p>Zeal College of Engineering and Research, Narhe, Pune, Maharashtra</p>
+          </div>
+
+          <div class="contact-profiles-row">
+            <span class="mono-label">PROFILES</span>
+            <div class="social-links" aria-label="Connect profiles">
+              <a href="https://www.linkedin.com/in/godavari-goundgave/" target="_blank" rel="noopener noreferrer" class="social-pill glass-card">LinkedIn</a>
+              <a href="https://github.com/godavarigoundgave052-collab" target="_blank" rel="noopener noreferrer" class="social-pill glass-card">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <p class="footer-thanks">Thank you for visiting my portfolio!</p>
+        <p class="footer-motto">&ldquo;Learning, Creating, and Growing Through Technology.&rdquo; &mdash; &copy; <span id="currentYear">2026</span> Godavari Goundgave</p>
+      </div>
+      <a href="#hero" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Projects -->
+  <div
+    class="lightbox"
+    id="lightboxModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightboxTitle"
+    hidden
+  >
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog glass-card">
+      <button
+        type="button"
+        class="lightbox-close"
+        id="lightboxClose"
+        aria-label="Close project preview"
+      >
+        &times;
+      </button>
+
+      <div class="lightbox-media">
+        <img id="lightboxImg" src="" alt="" />
+        <div class="lightbox-nav">
+          <button type="button" class="nav-arrow" id="lightboxPrev" aria-label="Previous project">
+            &#8592;
+          </button>
+          <span class="lightbox-counter" id="lightboxCounter">1 / 3</span>
+          <button type="button" class="nav-arrow" id="lightboxNext" aria-label="Next project">
+            &#8594;
+          </button>
+        </div>
+      </div>
+
+      <div class="lightbox-details">
+        <div class="lightbox-meta-top">
+          <span class="category-badge" id="lightboxCategory">Project</span>
+          <span class="mono-label" id="lightboxYear">2026</span>
+        </div>
+        <h2 id="lightboxTitle">Project Title</h2>
+        <p class="lightbox-desc" id="lightboxDesc"></p>
+
+        <div class="lightbox-specs" id="lightboxSpecs"></div>
+        <div class="tag-row" id="lightboxTags"></div>
+
+        <div class="lightbox-actions" id="lightboxActions"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/js/portfolio-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
